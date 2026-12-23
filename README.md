@@ -99,34 +99,6 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 
 </div>
 
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mleydev&bg_color=0D1117&color=A78BFA&line=EC4899&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/mleydev">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mleydev&repo=portfolio-monorepo&theme=radical&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/mleydev">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mleydev&repo=Travel-Agency&theme=radical&hide_border=true&bg_color=0D1117" />
-</a>
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
