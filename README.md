@@ -81,16 +81,6 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mleydev&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" />
-
-</div>
-
----
-
 ## 🐍 Contribution Graph
 
 <div align="center">
@@ -98,34 +88,6 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 <img src="https://raw.githubusercontent.com/mleydev/mleydev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
 </div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mleydev&bg_color=0D1117&color=A78BFA&line=EC4899&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/mleydev">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mleydev&repo=portfolio-monorepo&theme=radical&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/mleydev">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mleydev&repo=Travel-Agency&theme=radical&hide_border=true&bg_color=0D1117" />
-</a>
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 
@@ -149,5 +111,7 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:09090F&height=120&section=footer&animation=fadeIn" width="100%" />
 
 **Code with passion. Build with purpose. 🚀**
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=500&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mehdi+%F0%9F%91%8B;Frontend+Developer;Building+Creative+Web+Experiences;Always+Learning+New+Things" />
+</div>
 </div>
