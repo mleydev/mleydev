@@ -81,16 +81,6 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mleydev&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" />
-
-</div>
-
----
-
 ## 🐍 Contribution Graph
 
 <div align="center">
