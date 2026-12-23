@@ -149,5 +149,7 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:09090F&height=120&section=footer&animation=fadeIn" width="100%" />
 
 **Code with passion. Build with purpose. 🚀**
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=500&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mehdi+%F0%9F%91%8B;Frontend+Developer;Building+Creative+Web+Experiences;Always+Learning+New+Things" />
+</div>
 </div>
