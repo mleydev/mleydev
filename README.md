@@ -84,7 +84,7 @@ I enjoy turning creative ideas into real digital products, exploring new technol
 ## 🐍 Contribution Graph
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/mleydev/mleydev/output/github-contribution-grid-snake.gif"
+    src="https://raw.githubusercontent.com/mleydev/mleydev/output/github-contribution-grid-snake-dark.svg"
     width="100%"
     alt="GitHub Contribution Snake Animation"
   />
