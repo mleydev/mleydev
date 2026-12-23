@@ -1,118 +1,87 @@
- 
+<!-- PROFILE HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:7C3AED,100:EC4899&height=220&section=header&text=MEHDI%20LEILAEI&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Creative%20Developer%20%7C%20Building%20Digital%20Experiences&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:312E81,70:7C3AED,100:EC4899&height=230&section=header&text=MEHDI%20LEILAEI&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=Frontend%20Developer%20%7C%20Creative%20Problem%20Solver&descAlignY=58&descSize=16&animation=fadeIn" alt="Mehdi Leilaei profile banner" />
 
-<a href="https://github.com/mleydev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mehdi+Leilaei+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;React+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Experiences+%E2%9C%A8;Always+Learning+%26+Creating+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<a href="https://github.com/mleydev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I%27m+Mehdi+%F0%9F%91%8B;I+build+modern+web+experiences;React+%7C+Next.js+%7C+TypeScript;Learning%2C+building%2C+and+shipping+%F0%9F%9A%80" alt="Typing introduction" /></a>
 
 <br/>
-
-<a href="https://github.com/mleydev">
-  <img src="https://img.shields.io/github/followers/mleydev?label=Followers&style=for-the-badge&logo=github&color=7C3AED" />
-</a>
-<a href="https://github.com/mleydev?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repositories-Explore-EC4899?style=for-the-badge&logo=github" />
-</a>
+<a href="https://github.com/mleydev?tab=followers"><img src="https://img.shields.io/github/followers/mleydev?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED" alt="GitHub followers" /></a>
+<a href="https://github.com/mleydev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-EC4899?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+<a href="https://mehdi-leylaei-6.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-```typescript
-const mehdi = {
-  name: "Mehdi Leilaei",
-  username: "mleydev",
-  role: "Frontend Developer",
-  location: "Iran 🇮🇷",
-  interests: [
-    "Web Development",
-    "UI/UX Design",
-    "Creative Coding",
-    "Building Digital Products"
-  ],
-  currentlyLearning: [
-    "Advanced React",
-    "Next.js",
-    "Backend Development"
-  ],
-  motto: "Code. Create. Innovate."
-};
-```
+I'm Mehdi, a frontend-focused developer who enjoys turning ideas into clean, responsive, and useful digital experiences.
 
-I'm a developer passionate about building modern, responsive, and user-friendly web applications.
-
-I enjoy turning creative ideas into real digital products, exploring new technologies, and continuously improving my development skills.
+- 💻 Focused on React, Next.js, TypeScript, and modern UI development
+- 🧩 Interested in UI/UX, product thinking, and clean code
+- 🌱 Exploring backend development with Node.js and NestJS
+- 🤝 Open to collaboration and meaningful projects
+- 🚀 I learn best by building real products and solving practical problems
 
 ---
 
-## ⚡ Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-### Frontend
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend technologies" />
 
-### Backend & Tools
+**Backend & Database — currently exploring**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,git,github,vscode,postgres,prisma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma&theme=dark" alt="Backend technologies" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&theme=dark" alt="Development tools" />
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 What I’m Building
 
 <div align="center">
+<a href="https://github.com/mleydev"><img src="https://img.shields.io/badge/CHIDINO-Digital%20Menu%20Platform-C81D11?style=for-the-badge&labelColor=171421" alt="Chidino digital menu platform" /></a>
+</div>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mleydev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899&text_color=FFFFFF&rank_icon=github" />
+I'm working with a teammate on **Chidino**, a digital menu platform for restaurants, cafés, and fast-food businesses. The first version focuses on displaying menus through QR codes.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mleydev&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" />
+---
 
+## 📊 GitHub Overview
+
+<div align="center">
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=mleydev&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899&text_color=E5E7EB" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mleydev&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most used languages" />
 <br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=mleydev&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA" />
-
+<img width="72%" src="https://github-readme-streak-stats.herokuapp.com/?user=mleydev&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" />
 </div>
 
 ---
 
-## 🐍 Contribution Graph
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/mleydev/mleydev/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Snake Animation"
-  />
-</div>
-
-## 🌐 Connect With Me
+## 🐍 Contribution Activity
 
 <div align="center">
-
-<a href="https://github.com/mleydev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://mehdi-leylaei-6.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
+<img width="100%" src="https://raw.githubusercontent.com/mleydev/mleydev/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 </div>
 
 ---
 
+## 🌐 Find Me Around the Web
+
 <div align="center">
-
-### ✨ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:09090F&height=120&section=footer&animation=fadeIn" width="100%" />
-
-**Code with passion. Build with purpose. 🚀**
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=500&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mehdi+%F0%9F%91%8B;Frontend+Developer;Building+Creative+Web+Experiences;Always+Learning+New+Things" />
-</div>
+<a href="https://github.com/mleydev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://mehdi-leylaei-6.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<br/><br/>
+**Thanks for stopping by!**
+*Keep learning. Keep building. Keep creating.* ✨
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:09090F&height=120&section=footer" alt="Profile footer" />
 </div>
