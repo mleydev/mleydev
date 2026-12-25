@@ -42,19 +42,6 @@ Frontend-focused developer building clean, accessible, and product-driven web ex
 
 ---
 
-## 🚀 Featured Project
-
-<div align="center">
-
-### <a href="https://github.com/mleydev">🍽️ Chidino (SmartMenu)</a>
-
-`QR Menus` · `SaaS` · `Restaurants & Cafés` · `Team Build`
-
-A digital menu platform designed for restaurants, cafés, and fast-food spots—starting with fast, mobile-first QR code menus and scalable menu management.
-
-</div>
-
----
 
 ## 📊 GitHub Analytics
 
